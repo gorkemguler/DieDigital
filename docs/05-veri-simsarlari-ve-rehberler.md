@@ -55,6 +55,7 @@ ABD'de yaşadıysan, orada adresin veya telefonun kaydedildiyse, kişi arama sit
 - Bu siteler veriyi başka kaynaklardan tekrar toplar. 3-6 ayda bir kontrol et.
 - Kaliforniya'da yaşıyorsan eyaletin DROP platformu tek başvuruyla kayıtlı tüm veri simsarlarına silme talebi iletiyor.
 - Ücretli hizmetler (Incogni, DeleteMe, Optery gibi) bu talepleri senin adına düzenli olarak gönderir. Bu hizmetlere de veri verdiğini unutma.
+- Ücretsiz, açık kaynaklı ve yerel bir seçenek olarak [f*ck Data Brokers](https://databrokers.dev/), kayıtlı veri simsarlarına silme talepleri hazırlayıp kendi bilgisayarından gönderen MIT lisanslı bir Python aracıdır. Sitelerde profillerini aramaz veya verinin silindiğini kanıtlamaz; her talebi gözden geçir ve sonucu kendin doğrula.
 
 ## 5.4 Avrupa'daki veri simsarları ve reklam ağları
 

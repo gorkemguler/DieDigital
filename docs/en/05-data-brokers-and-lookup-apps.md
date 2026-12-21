@@ -48,6 +48,7 @@ If you've lived in the US, or your address or phone number was ever recorded the
 - **California residents:** the state's DROP platform (Delete Request and Opt-out Platform) sends a single deletion request to every registered data broker.
 - **Other US states:** a growing number of states have privacy laws that give residents a right to delete; several also require data brokers to register, which gives you a list to work through.
 - Paid services (such as Incogni, DeleteMe, Optery) send these requests on your behalf regularly. Remember that you're giving data to them too.
+- For a free, open-source local option, [f*ck Data Brokers](https://databrokers.dev/) is an MIT-licensed Python tool that prepares and sends registry-based deletion requests from your own computer. It does not search broker sites for your profiles or prove deletion; review each request and verify the result yourself.
 
 ## 5.3 Data brokers and ad networks in Europe and the UK
 
